@@ -1,0 +1,42 @@
+﻿// V0.0.7.7: Windows 可执行文件图标 + VERSIONINFO 资源块
+// 版本/版权信息统一引用 VersionInfo.h（Single Source of Truth），迭代时只需修改 VersionInfo.h
+
+// V0.0.14: 声明 UTF-8 编码（code page 65001），修复新版 VS RC 编译器对
+// VersionInfo.h 中含中文字符（"蕉门3.5+"）的 UTF-8 多字节序列误解析问题
+// （旧版 RC 编译器较宽松可自动跳过，新版严格校验导致 RC2104）
+#pragma code_page(65001)
+
+#include "../src/VersionInfo.h"
+
+// 图标资源
+IDI_ICON1 ICON "app_icon.ico"
+
+// 版本信息资源块 — 右键 EXE → 属性 → 详细信息 可查看
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION    FRANKACER_VERSION_MAJOR,FRANKACER_VERSION_MINOR,FRANKACER_VERSION_PATCH,FRANKACER_VERSION_TWEAK
+PRODUCTVERSION FRANKACER_VERSION_MAJOR,FRANKACER_VERSION_MINOR,FRANKACER_VERSION_PATCH,FRANKACER_VERSION_TWEAK
+FILEFLAGSMASK  0x3fL
+FILEFLAGS      0
+FILEOS         0x00040004L
+FILETYPE       0x00000001L
+FILESUBTYPE    0x00000000L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      FRANKACER_ORG_NAME
+            VALUE "FileDescription",  "HIGH-PRECISION AUTO CLICKER"
+            VALUE "FileVersion",      FRANKACER_VERSION
+            VALUE "InternalName",     FRANKACER_APP_NAME
+            VALUE "LegalCopyright",   FRANKACER_COPYRIGHT
+            VALUE "OriginalFilename", FRANKACER_APP_NAME ".exe"
+            VALUE "ProductName",      FRANKACER_APP_NAME
+            VALUE "ProductVersion",   FRANKACER_VERSION
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

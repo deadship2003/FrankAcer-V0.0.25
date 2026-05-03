@@ -1,0 +1,140 @@
+FrankACER Software License Agreement
+====================================
+
+Version: @FRANKACER_VERSION@
+Effective Date: @FRANKACER_BUILD_DATE@
+Copyright Holder: Frank
+Contact: Deadship2003@gmail.com
+
+IMPORTANT — READ CAREFULLY BEFORE USING THE SOFTWARE.
+
+By installing, copying, or using FrankACER (the "Software"), you agree
+to be bound by the terms of this License Agreement (the "Agreement").
+If you do not agree to the terms, you must not install or use the Software.
+
+----------------------------------------------------------------------------
+1. DEFINITIONS
+----------------------------------------------------------------------------
+
+  "Software" means the FrankACER application and all associated files,
+  including but not limited to executable files, libraries, configuration
+  files, documentation, plugins, and any accompanying materials.
+
+  "Licensee" means the individual person who installs and/or uses the
+  Software.
+
+  "Copyright Holder" means Frank, the sole owner of all intellectual
+  property rights in the Software.
+
+----------------------------------------------------------------------------
+2. INTELLECTUAL PROPERTY OWNERSHIP
+----------------------------------------------------------------------------
+
+  The Software is proprietary software developed by and belonging to
+  Frank. All title, ownership rights, and intellectual property rights
+  in and to the Software (including but not limited to copyrights, patent
+  rights, trademark rights, trade secret rights, and all other proprietary
+  rights therein) are and shall remain the exclusive property of Frank.
+
+  The Software is protected by copyright law, international copyright
+  treaties, and other intellectual property laws and treaties.
+
+  No title to or ownership of the Software is transferred to the
+  Licensee under this Agreement.
+
+----------------------------------------------------------------------------
+3. GRANT OF LICENSE
+----------------------------------------------------------------------------
+
+  Subject to the terms and conditions of this Agreement, the Copyright
+  Holder hereby grants to the Licensee a limited, non-exclusive,
+  non-transferable, revocable, personal license to:
+
+    a) Install the Software on a single personal computer owned or
+       controlled by the Licensee.
+
+    b) Use the Software for personal, non-commercial purposes only.
+
+  This license does NOT include the right to:
+    a) Use the Software for any commercial purpose.
+    b) Modify, adapt, alter, translate, or create derivative works
+       based on the Software.
+    c) Reverse engineer, decompile, disassemble, or otherwise attempt
+       to discover the source code of the Software.
+    d) Distribute, sublicense, lease, lend, rent, or otherwise transfer
+       the Software to any third party.
+    e) Remove, alter, or obscure any proprietary notices or labels
+       on the Software.
+    f) Use the Software in any way that violates applicable law.
+
+----------------------------------------------------------------------------
+4. RESTRICTIONS
+----------------------------------------------------------------------------
+
+  The Licensee shall not:
+    a) Copy the Software except as necessary for installation on a
+       single personal computer.
+    b) Use the Software on more than one computer simultaneously.
+    c) Permit any third party to use the Software.
+    d) Publish, disclose, or otherwise make available any results of
+       benchmarking or performance testing of the Software.
+    e) Use any automated means to access or interact with the Software
+       in a manner not intended by the Copyright Holder.
+
+----------------------------------------------------------------------------
+5. TERM AND TERMINATION
+----------------------------------------------------------------------------
+
+  This Agreement is effective upon installation or first use of the
+  Software and shall continue until terminated.
+
+  The Copyright Holder may terminate this Agreement at any time if the
+  Licensee breaches any term or condition of this Agreement.
+
+  Upon termination, the Licensee must immediately cease all use of the
+  Software and destroy all copies in their possession.
+
+----------------------------------------------------------------------------
+6. DISCLAIMER OF WARRANTIES
+----------------------------------------------------------------------------
+
+  THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND,
+  EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+  IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT,
+  INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES
+  ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF
+  ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+  The Copyright Holder does not warrant that the Software will meet the
+  Licensee's specific requirements, that the Software will operate
+  uninterrupted or error-free, that all defects or errors will be
+  corrected, or that the Software is free of viruses or other harmful
+  components.
+
+----------------------------------------------------------------------------
+7. LIMITATION OF LIABILITY
+----------------------------------------------------------------------------
+
+  TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL
+  THE COPYRIGHT HOLDER BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT,
+  OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION,
+  DAMAGES FOR LOSS OF PROFITS, LOSS OF CONFIDENTIAL OR OTHER INFORMATION,
+  BUSINESS INTERRUPTION, PERSONAL INJURY, OR ANY OTHER PECUNIARY OR OTHER
+  LOSS WHATSOEVER) ARISING OUT OF THE USE OF OR INABILITY TO USE THE
+  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+----------------------------------------------------------------------------
+8. CONTACT
+----------------------------------------------------------------------------
+
+  For questions about this Agreement, please contact:
+
+      Frank
+      Email: Deadship2003@gmail.com
+
+====================================
+  FrankACER is a trademark of Frank.
+  All rights not expressly granted are reserved.
+====================================

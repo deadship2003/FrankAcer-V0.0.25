@@ -1,0 +1,37 @@
+{
+    "Keys": {
+        "IID": "com.frankacer.ntpplugin/1.0",
+        "MetaData": {
+            "name": "FrankACER NTP Syncer",
+            "version": "1.1.0",
+            "description": "NTP时间同步插件 - 多服务器选择/中位数滤波/平滑时间调整",
+            "author": "FrankACER",
+            "dependencies": [],
+            "compatibility": {
+                "qt_version": "6.11.0",
+                "minimum_qt_version": "6.2.0"
+            },
+            "settings": {
+                "default_servers": [
+                    "ntp.aliyun.com",
+                    "ntp1.aliyun.com",
+                    "ntp2.aliyun.com",
+                    "ntp3.aliyun.com",
+                    "ntp4.aliyun.com",
+                    "ntp5.aliyun.com",
+                    "ntp1.tencent.com",
+                    "ntp2.tencent.com",
+                    "ntp3.tencent.com",
+                    "ntp4.tencent.com",
+                    "ntp5.tencent.com",
+                    "gz-arts.com"
+                ],
+                "target_accuracy_ms": 10,
+                "median_sample_count": 5,
+                "smooth_adjust_enabled": true,
+                "smooth_steps": 10,
+                "smooth_interval_ms": 1000
+            }
+        }
+    }
+}

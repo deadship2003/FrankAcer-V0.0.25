@@ -1,0 +1,95 @@
+{\rtf1\ansi\deff0{\fonttbl{\f0 Calibri;}}
+\f0\fs22
+{\b\fs28 FRANKACER SOFTWARE LICENSE AGREEMENT}\par
+\par
+Version: @FRANKACER_VERSION@\par
+Effective Date: @FRANKACER_BUILD_DATE@\par
+Copyright Holder: Frank\par
+Contact: Deadship2003@gmail.com\par
+\par
+{\b IMPORTANT \u8212? READ CAREFULLY BEFORE USING THE SOFTWARE.}\par
+\par
+By installing, copying, or using FrankACER (the "Software"), you agree to be bound by the terms of this License Agreement (the "Agreement"). If you do not agree to the terms, you must not install or use the Software.\par
+\par
+{\b 1. DEFINITIONS}\par
+\par
+"Software" means the FrankACER application and all associated files, including but not limited to executable files, libraries, configuration files, documentation, plugins, and any accompanying materials.\par
+\par
+"Licensee" means the individual person who installs and/or uses the Software.\par
+\par
+"Copyright Holder" means Frank, the sole owner of all intellectual property rights in the Software.\par
+\par
+{\b 2. INTELLECTUAL PROPERTY OWNERSHIP}\par
+\par
+The Software is proprietary software developed by and belonging to Frank. All title, ownership rights, and intellectual property rights in and to the Software (including but not limited to copyrights, patent rights, trademark rights, trade secret rights, and all other proprietary rights therein) are and shall remain the exclusive property of Frank.\par
+\par
+The Software is protected by copyright law, international copyright treaties, and other intellectual property laws and treaties.\par
+\par
+No title to or ownership of the Software is transferred to the Licensee under this Agreement.\par
+\par
+{\b 3. GRANT OF LICENSE}\par
+\par
+Subject to the terms and conditions of this Agreement, the Copyright Holder hereby grants to the Licensee a limited, non-exclusive, non-transferable, revocable, personal license to:\par
+\par
+a) Install the Software on a single personal computer owned or controlled by the Licensee.\par
+\par
+b) Use the Software for personal, non-commercial purposes only.\par
+\par
+This license does NOT include the right to:\par
+\par
+a) Use the Software for any commercial purpose.\par
+\par
+b) Modify, adapt, alter, translate, or create derivative works based on the Software.\par
+\par
+c) Reverse engineer, decompile, disassemble, or otherwise attempt to discover the source code of the Software.\par
+\par
+d) Distribute, sublicense, lease, lend, rent, or otherwise transfer the Software to any third party.\par
+\par
+e) Remove, alter, or obscure any proprietary notices or labels on the Software.\par
+\par
+f) Use the Software in any way that violates applicable law.\par
+\par
+{\b 4. RESTRICTIONS}\par
+\par
+The Licensee shall not:\par
+\par
+a) Copy the Software except as necessary for installation on a single personal computer.\par
+\par
+b) Use the Software on more than one computer simultaneously.\par
+\par
+c) Permit any third party to use the Software.\par
+\par
+d) Publish, disclose, or otherwise make available any results of benchmarking or performance testing of the Software.\par
+\par
+e) Use any automated means to access or interact with the Software in a manner not intended by the Copyright Holder.\par
+\par
+{\b 5. TERM AND TERMINATION}\par
+\par
+This Agreement is effective upon installation or first use of the Software and shall continue until terminated.\par
+\par
+The Copyright Holder may terminate this Agreement at any time if the Licensee breaches any term or condition of this Agreement.\par
+\par
+Upon termination, the Licensee must immediately cease all use of the Software and destroy all copies in their possession.\par
+\par
+{\b 6. DISCLAIMER OF WARRANTIES}\par
+\par
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.\par
+\par
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\par
+\par
+The Copyright Holder does not warrant that the Software will meet the Licensee's specific requirements, that the Software will operate uninterrupted or error-free, that all defects or errors will be corrected, or that the Software is free of viruses or other harmful components.\par
+\par
+{\b 7. LIMITATION OF LIABILITY}\par
+\par
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF PROFITS, LOSS OF CONFIDENTIAL OR OTHER INFORMATION, BUSINESS INTERRUPTION, PERSONAL INJURY, OR ANY OTHER PECUNIARY OR OTHER LOSS WHATSOEVER) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\par
+\par
+{\b 8. CONTACT}\par
+\par
+For questions about this Agreement, please contact:\par
+\par
+Frank\par
+Email: Deadship2003@gmail.com\par
+\par
+\par
+{\b\fs22 FrankACER is a trademark of Frank. All rights not expressly granted are reserved.}\par
+}
